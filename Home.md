@@ -67,5 +67,5 @@ The website uses [docusaurus](https://docusaurus.io/) as the backbone, you could
 ### 1.3 Website Deployment
 Deploy to the GitHub io page, use the following bash command.
 ```bash
-DEPLOYMENT_BRANCH=main GIT_USER=Xinyuzhangg yarn deploy
+NODE_OPTIONS=--openssl-legacy-provider DEPLOYMENT_BRANCH=main GIT_USER="User" yarn deploy
 ```
