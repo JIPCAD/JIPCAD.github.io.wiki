@@ -62,7 +62,7 @@ In the website repo, there are two branches:
   * Where the source code before building is hosted.
 Use the git to get the code and switch to the source branch. Edit and push files at the source branch and then deploy the code following the [1.3](#13-website-deployment) chapter.
 #### 1.2.2 More Instruction
-The website uses [docusaurus](https://docusaurus.io/) is the backbone, you could read the [docusaurus doc](https://docusaurus.io/docs) for more instruction.
+The website uses [docusaurus](https://docusaurus.io/) as the backbone, you could read the [docusaurus doc](https://docusaurus.io/docs) for more instruction.
 ### 1.3 Website Deployment
 Deploy to the github io page, use the following bash command.
 ```bash
