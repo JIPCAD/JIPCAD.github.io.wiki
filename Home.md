@@ -51,22 +51,19 @@ The current JIPCAD documentation includes the following parts
 ## 2. Website Management
 
 ### 2.1 Website Files
-Edit the files in the corresponding folder to manage the website contents after switching to the source branch.
+Edit the files in the corresponding folder to manage the website contents. Ensure that you are in the **source** branch.
 
-### 2.2 Website Editing
-
-#### 2.2.1 Get The Source Code
-In the website repo, there are two branches:
-* main branch
-  * Where the deployed built is hosted and what people see at the website.
-  * Do Not Directly Edit Files At the Main Branch!!!
-* source branch
-  * Where the source code before the building is hosted.
-Use the git to get the code and switch to the source branch. Edit and push files at the source branch and then deploy the code following the [1.3](#13-website-deployment) chapter.
-#### 2.2.2 More Instruction
 The website uses [docusaurus](https://docusaurus.io/) as the backbone, you could read the [docusaurus doc](https://docusaurus.io/docs) for more instruction.
-### 2.3 Website Deployment
-Deploy to the GitHub io page, use the following bash command.
+
+### 2.2 Website Deployment
+In this website repo, there are two branches:
+1. deploy
+    * Where the deployed built is hosted and what people see at the website.
+    * **Do not directly edit files at the deploy branch!!!**
+2. source
+    * Where the source code before the building is hosted.
+
+Deploy to the JIPCAD.github.io page, use the following bash command:
 ```bash
-NODE_OPTIONS=--openssl-legacy-provider DEPLOYMENT_BRANCH=main GIT_USER="User" yarn deploy
+GIT_USER=<GH username> USE_SSH=true yarn deploy
 ```
