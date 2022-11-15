@@ -1,11 +1,40 @@
 # JIPCAD Website Editing Tutorial
 
-The intention of starting the [JIPCAD website](https://jipcad.github.io/) is for hosting and maintaining the JIPCAD documentation. Besides, to allow for a place where the amazing creations of URAP members can be exhibited.
-Therefore, every JIPCAD contributor is encouraged to update and improve the JIPCAD documentation and create blogs to show your creations and illustrate how you have created them.
-It's also more than welcome if you could contribute to the general Q&A page to report and document any bug or bummer you have encountered while using the software so that the other members could benefit tremendously from your post.
-Then let's dive into the structure of the website and see where should you put your editions.
+The intention of starting the [JIPCAD website](https://jipcad.github.io/) is to host and maintain JIPCAD documentation, as well as allow for a place where the amazing creations of URAP members and users are exhibited.
+Every JIPCAD contributor is encouraged to update and improve the JIPCAD documentation and post on the blog display your creations and detail your methods behind their creation.
+It's also vastly helpful to contribute to the general Q&A page to report and document any bug or bummer you have encountered while using the software so other users can avoid spending mass amounts of time reinventing the wheel.
+Now let's dive into how to locally host the repository, the structure of the website, and where should you put your additions.
 
-## 1. Website Structure
+## 1. Installation
+The NOME website is built using [docusaurs](https://docusaurus.io/docs), which extends [yarn](https://classic.yarnpkg.com/lang/en/), and thus requires [Node.js](https://nodejs.org/en/) to run.
+
+### 1.0 Github
+If not already installed, download [Github Desktop](https://desktop.github.com/) and clone the repository to a blank folder.
+
+### 1.1 Node.js
+Setup:
+* Mac and Windows, download the installer for the LTS version of Node.js found on [their website](https://nodejs.org/en/download/)
+* Linux: 64-bit and ARMv7/8 binaries are available at the above link
+On any terminal, run `node -v` to check if it has been successfully installed
+
+### 1.2 Yarn 
+JIPCAD.github.io is built using a legacy version of yarn, v1.22.19, meaning that [classic.yarnpkg.com](https://classic.yarnpkg.com/lang/en/) should be used for installation/troubleshooting information and not the [modern website](https://yarnpkg.com/getting-started/migration) for v2 and more recent yarn.
+First time-setup:
+* Navigate to the repository folder in terminal
+* Run `yarn` or `yarn install` (they are identical commands)
+* Check if yarn is installed with `yarn -v`. Now that yarn is installed, running `yarn` or `yarn install` will check if yarn is up-to-date.
+Congratulations! You've locally built JIPCAD.github.io. To host, run `yarn start` and a browser window will open with your version of the website. Here, you can edit files, compare to the original, and when ready, push to the repository!
+
+### 1.3 Notes
+* All commands must be run on an administrator command-level; on a Windows computer with multiple profiles, this means the terminal must be right-clicked and run as administrator on any but default user.
+  * A shortcut for this is to hit windows key, type "cmd", and ctrl+shift+enter
+* Do not update yarn when first installing it, this will overwrite the provided docusaurus commands. Simply run `yarn` to install v1.22.19
+* If the website displays warnings about "unmet peer dependency" or compiles with errors when running `yarn start`, uninstall node (through standard Windows/OSX uninstall app function) and reinstall v.16.13.10 ([steps])(https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/69732182#69732182)
+* While the website is running locally, use ctrl+c or cntrl+pause to end the hosting.
+
+
+
+## 2. Website Structure
 The current JIPCAD documentation includes the following parts
 
 * `Documentation`
@@ -48,14 +77,14 @@ The current JIPCAD documentation includes the following parts
   * The download page keeps the Mac and Windows executables.
   * Version management should be maintained on this page to keep logging the updates and new features of JIPCAD software.
 
-## 2. Website Management
+## 3. Website Management
 
-### 2.1 Website Files
+### 3.1 Website Files
 Edit the files in the corresponding folder to manage the website contents. Ensure that you are in the **source** branch.
 
 The website uses [docusaurus](https://docusaurus.io/) as the backbone, you could read the [docusaurus doc](https://docusaurus.io/docs) for more instruction.
 
-### 2.2 Website Deployment
+### 3.2 Website Deployment
 In this website repo, there are two branches:
 1. deploy
     * Where the deployed built is hosted and what people see at the website.
