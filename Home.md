@@ -31,7 +31,7 @@ Congratulations! You've locally built JIPCAD.github.io. To host, run `yarn start
 * All commands must be run on an administrator command-level; on a Windows computer with multiple profiles, this means the terminal must be right-clicked and run as administrator on any but default user.
   * A shortcut for this is to hit windows key, type "cmd", and ctrl+shift+enter
 * Do not update yarn when first installing it, this will overwrite the provided docusaurus commands. Simply run `yarn` to install v1.22.19
-* If the website displays warnings about "unmet peer dependency" or compiles with errors when running `yarn start`, uninstall node (through standard Windows/OSX uninstall app function) and reinstall v.16.13.10 ([steps])(https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/69732182#69732182)
+* If the website displays warnings about "unmet peer dependency" or compiles with errors when running `yarn start`, uninstall node (through standard Windows/OSX uninstall app function) and reinstall v.16.13.10 ([steps](https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/69732182#69732182))
 * While the website is running locally, use ctrl+c or cntrl+pause to end the hosting.
 
 
