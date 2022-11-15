@@ -15,6 +15,7 @@ If not already installed, download [Github Desktop](https://desktop.github.com/)
 Setup:
 * Mac and Windows, download the installer for the LTS version of Node.js found on [their website](https://nodejs.org/en/download/)
 * Linux: 64-bit and ARMv7/8 binaries are available at the above link
+
 On any terminal, run `node -v` to check if it has been successfully installed
 
 ### 1.2 Yarn 
@@ -23,6 +24,7 @@ First time-setup:
 * Navigate to the repository folder in terminal
 * Run `yarn` or `yarn install` (they are identical commands)
 * Check if yarn is installed with `yarn -v`. Now that yarn is installed, running `yarn` or `yarn install` will check if yarn is up-to-date.
+
 Congratulations! You've locally built JIPCAD.github.io. To host, run `yarn start` and a browser window will open with your version of the website. Here, you can edit files, compare to the original, and when ready, push to the repository!
 
 ### 1.3 Notes
