@@ -23,7 +23,7 @@ JIPCAD.github.io is built using a legacy version of yarn, v1.22.19, meaning that
 First time-setup:
 * Navigate to the repository folder in terminal
 * Run `yarn` or `yarn install` (they are identical commands)
-* Check if yarn is installed with `yarn -v`. Now that yarn is installed, running `yarn` or `yarn install` will check if yarn is up-to-date.
+* Check if yarn is installed with `yarn -v`. Now that yarn is installed, running `yarn` or `yarn install` will check if yarn is up to date.
 
 Congratulations! You've locally built JIPCAD.github.io. To host, run `yarn start` and a browser window will open with your version of the website. Here, you can edit files, compare to the original, and when ready, push to the repository!
 
