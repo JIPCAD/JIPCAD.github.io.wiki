@@ -36,7 +36,7 @@ Congratulations! You've locally built JIPCAD.github.io. To host, run `yarn start
 * Do not update yarn when first installing it, this will overwrite the provided docusaurus commands. Simply run `yarn` to install v1.22.19
 * If the website displays warnings about "unmet peer dependency" or compiles with errors when running `yarn start`, uninstall node (through standard Windows/OSX uninstall app function) and reinstall v.16.13.10 ([steps](https://stackoverflow.com/questions/69692842/error-message-error0308010cdigital-envelope-routinesunsupported/69732182#69732182))
 * While the website is running locally, use ctrl+c or cntrl+pause to end the hosting.
-* "npx" commands are built into docusaurus/yarn and can be run after following the above steps. "npm" commands refer to the npm package manager, which may or may not be installed with node depending on the method of installation (version can be checked with `npm -v`). "nvm" commands are commands for Node Version Manager or Node Version Manager for Windows, which are two separate projects.
+* "npx" commands are built into docusaurus/yarn and can be run after following the above steps. "npm" commands refer to the npm package manager, which may or may not be installed with node depending on the method of installation (version can be checked with `npm -v`). "nvm" commands are commands for Node Version Manager or Node Version Manager for Windows, which are two separate projects. Chocolately is a package handler which may be present on your computer if Node was installed using a downloaded installer.
 
 
 
