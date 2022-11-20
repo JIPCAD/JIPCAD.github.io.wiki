@@ -13,7 +13,9 @@ If not already installed, download [Github Desktop](https://desktop.github.com/)
 
 ### 1.1 Node.js
 Setup:
-* Mac and Windows, download the installer for the LTS version of Node.js found on [their website](https://nodejs.org/en/download/)
+* Mac and Windows, download the installer for the 16.13.0 version of Node.js found on [their website](https://nodejs.org/en/download/)
+  * This is found on the 5th page of the "Previous Releases" menu
+  * Check all boxes during install
 * Linux: 64-bit and ARMv7/8 binaries are available at the above link
 
 On any terminal, run `node -v` to check if it has been successfully installed
