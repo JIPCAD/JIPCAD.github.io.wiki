@@ -83,6 +83,10 @@ The current JIPCAD documentation includes the following parts
   * The download page keeps the Mac and Windows executables.
   * Version management should be maintained on this page to keep logging the updates and new features of JIPCAD software.
 
+### 2.1 Editing Website
+Assorted Notes:
+When linking to other pages on the website, it is most stable to use the entire docs path. Ex: if I want to link to the Generators page, my markdown might look like this: this information can be found on the [generators page](docs/lang-ref/generators).
+
 ## 3. Website Management
 
 ### 3.1 Website Files
