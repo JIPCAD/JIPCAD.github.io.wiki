@@ -83,9 +83,40 @@ The current JIPCAD documentation includes the following parts
   * The download page keeps the Mac and Windows executables.
   * Version management should be maintained on this page to keep logging the updates and new features of JIPCAD software.
 
-### 2.1 Editing Website
-Assorted Notes:
-When linking to other pages on the website, it is most stable to use the entire docs path. Ex: if I want to link to the Generators page, my markdown might look like this: this information can be found on the [generators page](docs/lang-ref/generators).
+### 2.1 Contributing to the Website: Tips & Tricks
+
+### 2.1.0: Workflow
+* Some things are easy to edit in a Docusaurus website, some things are hard. When updating the website, I highly suggest you follow this or a similar method:
+  * Go through every page on the live website, making a paper list of what edits you want where. Have headers for each page of the website and bullet points for edits. Indent headers and bullet points to match page structure.
+  * Go through your list of edits and mark them with a number 1-4, describing the difficulty of the edit:
+  * 1: minor edits (e.g. grammar, broken images links) to existing pages.
+  * 2: new pages, docs and blog posts go here.
+  * 3: organizational issues to be solved, such as sidebar out of alignment or resizing images. Included here also would be organizational work on the website's files themselves, such as sorting assets into folders for ease of use. Addition of categories to the website (such as a new horizontal section beyond Documentation, Exhibition, and Downloads) should go here.
+  * 4: new functionality to be added to the website, which will likely require manipulation of the website's foundations.
+  * Work through your list in the order of easiest to hardest. Generally 2 will take the greatest amount of time and 4 the greatest effort. When any single item is complete, cross it off your list with a bright-colored pen. When every line is visibly sliced through, do a final grammar pass and push your updated website. Congrats!
+* Use alt + x to move a line of text up & down the doc without copy-paste
+* You can and should leave the local website open when editing; whenever a file is saved on your computer, the local version will automatically update without having to stop and start again--however, it often takes two refreshes on the websites to see the new edits.
+  * This behavior is visible by looking at the terminal running the localhost website; when a file is saved in VSCode, the website will update. If the website "compiles without error" but the behavior is not as you would expect it, the problem is in your coding.
+* The naming convention for any new assets or pages is all lowercase with dashes instead of spaces between words, as spaces can mess with docusaurus' automatic pathing.
+* On the whole, editing the website's files will do what you think it will do: adding a folder adds a sidebar level, adding a page adds a page to the website. Breaking the website can be fixed by simply deleting the new offending change, so don't be afraid to try strange things.
+
+### 2.1.1: Markdown & Editing Docs
+* All pages in the Documentation tab of the website are edited in the docs folder.
+* For an intro to markdown, [GeeksforGeeks](https://www.geeksforgeeks.org/introduction-to-markdown/) is friendly, while [Daring Fireball](https://daringfireball.net/projects/markdown/syntax) has more detailed information.
+* Info enclosed in --- at the top of a doc is metadata that helps arrange your page within the website. The most common ones are slug (allows for a custom path to the doc), sidebar_position (dictates how pages should be arranged from top to bottom of the sidebar in numbers, 1 is top), and title, but all options can be found on the [Docusaurus website](https://docusaurus.io/docs/api/plugins/@docusaurus/plugin-content-docs#sidebar_position) and can be quite helpful.
+* For coding dropdowns (the blue spoiler-text ones), add a blank line before and after </details> and </summary> to avoid all kinds of errors.
+* a _category_.json file inside a folder holds the organizational metadata for the folder itself (i.e., where the folder should be on the sidebar). To make one yourself, just open an existing _category_ file and ape the syntax.
+
+### 2.1.2: Images
+* Add new images to both /img and /static/img folders. Adding new images to other directories is irrelevant but mostly harmless.
+* To reference images inside docs, use the /img/[IMAGE-NAME] path.
+* If hosted on the Internet, URLs can also be used--but keep in mind URLs break frequently. The stablest option is to download and include the image as an asset if legal to do so.
+
+### 2.1.3: Blog
+* Add your information to the authors.yml file before adding blog posts. This makes it very easy to add your info in later posts by adding the ```authors: [YOUR-NAME]``` metadata at the top of the page.
+
+### 2.1.4: Random Notes
+When linking to other pages on the website, it is most stable to use the entire docs path. Ex: if I want to link to the Generators page, my markdown might look like this: ```this information can be found on the [generators page](docs/lang-ref/generators).```
 
 ## 3. Website Management
 
