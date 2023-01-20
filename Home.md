@@ -13,16 +13,16 @@ If not already installed, download [Github Desktop](https://desktop.github.com/)
 
 ### 1.1 Node.js
 Setup:
-* Mac and Windows, download the installer for the 16.13.0 version of Node.js found on [their website](https://nodejs.org/en/download/)
+* Mac and Windows, download the installer for the 16.14.0 version of Node.js found on [their website](https://nodejs.org/en/download/)
   * This is found on the 5th page of the "Previous Releases" menu
   * Check all boxes during install
-  * Nevermind, get NVM for Windows or NVM if on Mac, this lets you switch between and install different version with ease.
+  * Alternatively, get [NVM for Windows](https://github.com/coreybutler/nvm-windows) or [NVM](https://github.com/nvm-sh/nvm) if on Mac, this lets you switch between and install different version with ease. This is recommended, as sometimes features break in a certain version of node, and without NVM switching can be difficult.
 * Linux: 64-bit and ARMv7/8 binaries are available at the above link
 
 On any terminal, run `node -v` to check if it has been successfully installed
 
 ### 1.2 Yarn 
-JIPCAD.github.io is built using a legacy version of yarn, v1.22.19, meaning that [classic.yarnpkg.com](https://classic.yarnpkg.com/lang/en/) should be used for installation/troubleshooting information and not the [modern website](https://yarnpkg.com/getting-started/migration) for v2 and more recent yarn.
+JIPCAD.github.io is built using a legacy version of yarn, v1.22.15, meaning that [classic.yarnpkg.com](https://classic.yarnpkg.com/lang/en/) should be used for installation/troubleshooting information and not the [modern website](https://yarnpkg.com/getting-started/migration) for v2 and more recent yarn.
 First time-setup:
 * Navigate to the repository folder in terminal
 * Run `yarn` or `yarn install` (they are identical commands)
@@ -94,7 +94,7 @@ The current JIPCAD documentation includes the following parts
   * 3: organizational issues to be solved, such as sidebar out of alignment or resizing images. Included here also would be organizational work on the website's files themselves, such as sorting assets into folders for ease of use. Addition of categories to the website (such as a new horizontal section beyond Documentation, Exhibition, and Downloads) should go here.
   * 4: new functionality to be added to the website, which will likely require manipulation of the website's foundations.
   * Work through your list in the order of easiest to hardest. Generally 2 will take the greatest amount of time and 4 the greatest effort. When any single item is complete, cross it off your list with a bright-colored pen. When every line is visibly sliced through, do a final grammar pass and push your updated website. Congrats!
-* Use alt + x to move a line of text up & down the doc without copy-paste
+* Use alt + x to move a line of text up & down the doc without copy-pasting (in VSCode).
 * You can and should leave the local website open when editing; whenever a file is saved on your computer, the local version will automatically update without having to stop and start again--however, it often takes two refreshes on the websites to see the new edits.
   * This behavior is visible by looking at the terminal running the localhost website; when a file is saved in VSCode, the website will update. If the website "compiles without error" but the behavior is not as you would expect it, the problem is in your coding.
 * The naming convention for any new assets or pages is all lowercase with dashes instead of spaces between words, as spaces can mess with docusaurus' automatic pathing.
